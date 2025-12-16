@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#4A7C91" />
+  <meta name="description" content="Datenschutzerklärung – Kidsneed" />
+  <title>Datenschutz – Kidsneed</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --s-1: 8px; --s-2: 16px; --s-3: 24px; --s-4: 32px;
+      --radius-lg: 24px;
+      --radius-xl: 28px;
+      --shadow-subtle: 0 1px 3px rgba(45,42,38,.06);
+      --bg-canvas: #F5F0E8;
+      --bg-card: #FFFFFF;
+      --bg-muted: #EDE8DC;
+      --ink-primary: #2D2A26;
+      --ink-secondary: #6B665C;
+      --accent-math: #4A7C91;
+      --text-2xl: 24px;
+      --text-xl: 20px;
+      --text-md: 16px;
+      --text-sm: 14px;
+      --text-xs: 12px;
+      --motion-fast: 150ms;
+      --ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+      --app-max-w: 560px;
+      --font: 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font);
+      font-weight: 600;
+      font-size: var(--text-md);
+      line-height: 1.6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #app-frame {
+      width: 100%;
+      height: 100%;
+      background: var(--bg-card);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    @media (min-width: 520px) {
+      body { padding: var(--s-3); }
+      #app-frame {
+        max-width: var(--app-max-w);
+        height: 94dvh;
+        max-height: 920px;
+        border: 3px solid var(--ink-primary);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-subtle);
+      }
+    }
+
+    header {
+      height: 72px;
+      padding: 0 var(--s-3);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--s-2);
+      border-bottom: 3px solid var(--ink-primary);
+      background: var(--bg-card);
+      flex: 0 0 auto;
+    }
+
+    .brand-title {
+      font-size: var(--text-xl);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+
+    .btn {
+      min-height: 48px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 2px solid var(--ink-primary);
+      background: var(--bg-card);
+      color: var(--ink-secondary);
+      font-family: var(--font);
+      font-weight: 900;
+      font-size: var(--text-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: transform var(--motion-fast) var(--ease-out), box-shadow var(--motion-fast) var(--ease-out);
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 2px 10px rgba(45,42,38,.10); }
+    .btn:active { transform: translateY(1px); }
+
+    .viewport {
+      flex: 1;
+      overflow: auto;
+      padding: var(--s-3);
+      background: var(--bg-card);
+    }
+
+    .content {
+      border: 3px solid var(--ink-primary);
+      border-radius: var(--radius-xl);
+      padding: var(--s-4) var(--s-3);
+      background: linear-gradient(180deg, rgba(237,232,220,.55), rgba(255,255,255,1));
+    }
+
+    .content h1 {
+      margin: 0 0 var(--s-3);
+      font-size: var(--text-2xl);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+
+    .content h2 {
+      margin: var(--s-3) 0 var(--s-1);
+      font-size: var(--text-xl);
+      font-weight: 900;
+      color: var(--accent-math);
+    }
+
+    .content h3 {
+      margin: var(--s-2) 0 var(--s-1);
+      font-size: var(--text-md);
+      font-weight: 900;
+    }
+
+    .content p, .content li {
+      margin: 0 0 var(--s-2);
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    .content ul {
+      margin: 0 0 var(--s-2);
+      padding-left: var(--s-3);
+    }
+
+    .content a {
+      color: var(--accent-math);
+      text-decoration: underline;
+    }
+
+    .placeholder-notice {
+      background: var(--bg-muted);
+      border: 2px dashed var(--ink-secondary);
+      border-radius: 12px;
+      padding: var(--s-2);
+      margin: var(--s-2) 0;
+      font-size: var(--text-sm);
+      color: var(--ink-secondary);
+    }
+
+    .highlight-box {
+      background: rgba(74,124,145,.12);
+      border: 2px solid var(--accent-math);
+      border-radius: 12px;
+      padding: var(--s-2);
+      margin: var(--s-2) 0;
+    }
+    .highlight-box p {
+      margin: 0;
+      color: var(--ink-primary);
+    }
+  </style>
+</head>
+
+<body>
+  <div id="app-frame">
+    <header>
+      <div class="brand-title">Datenschutz</div>
+      <a class="btn" href="../">← Zurück</a>
+    </header>
+
+    <main class="viewport">
+      <div class="content">
+        <h1>🔒 Datenschutzerklärung</h1>
+
+        <div class="highlight-box">
+          <p>
+            <strong>Kurz & einfach:</strong> Kidsneed speichert nur lokale Daten (Punkte, Klasse) direkt auf deinem Gerät. Es werden keine persönlichen Daten an Server gesendet.
+          </p>
+        </div>
+
+        <h2>1. Verantwortlicher</h2>
+        <p>
+          Verantwortlich für die Datenverarbeitung auf dieser Website ist:<br><br>
+          <strong>Humaneed</strong><br>
+          Julian Hawkins<br>
+          Hoppenstedts Weg 1<br>
+          29308 Winsen (Aller)<br>
+          Deutschland<br><br>
+          E-Mail: <a href="mailto:washingturd@icloud.com">washingturd@icloud.com</a>
+        </p>
+
+        <h2>2. Welche Daten werden erfasst?</h2>
+
+        <h3>2.1 Lokale Speicherung (LocalStorage)</h3>
+        <p>
+          Kidsneed speichert folgende Daten <strong>lokal auf deinem Gerät</strong> (nicht auf Servern):
+        </p>
+        <ul>
+          <li><strong>Punktestand</strong> – Dein aktueller Lernfortschritt</li>
+          <li><strong>Klassenstufe</strong> – Die gewählte Klasse (1–4)</li>
+          <li><strong>Einstellungen</strong> – z.B. ob Erklärungen aktiviert sind</li>
+        </ul>
+        <p>
+          Diese Daten verlassen dein Gerät nicht und können jederzeit über den Elternbereich gelöscht werden.
+        </p>
+
+        <h3>2.2 Hosting</h3>
+        <p>
+          Diese Website wird über GitHub Pages gehostet. GitHub kann dabei technische Daten wie IP-Adressen verarbeiten. Weitere Informationen findest du in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.
+        </p>
+
+        <h3>2.3 Google Fonts</h3>
+        <p>
+          Diese Website nutzt Google Fonts zur einheitlichen Darstellung von Schriften. Beim Aufruf der Seite lädt dein Browser die benötigten Fonts von Google-Servern. Dabei wird deine IP-Adresse an Google übermittelt. Weitere Informationen: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Datenschutzerklärung</a>.
+        </p>
+
+        <h2>3. Cookies</h2>
+        <p>
+          Kidsneed verwendet <strong>keine Cookies</strong>. Alle Daten werden ausschließlich im LocalStorage deines Browsers gespeichert.
+        </p>
+
+        <h2>4. Externe Links</h2>
+        <p>
+          Kidsneed kann Links zu externen Websites enthalten. Für deren Datenschutzpraktiken sind wir nicht verantwortlich.
+        </p>
+
+        <h2>5. Kinder und Datenschutz</h2>
+        <p>
+          Kidsneed ist für Kinder der Klassen 1–4 konzipiert. Wir erheben bewusst <strong>keine personenbezogenen Daten von Kindern</strong>. Alle gespeicherten Daten (Punkte, Klasse) sind anonym und lokal.
+        </p>
+        <p>
+          Eltern können jederzeit über den geschützten Elternbereich alle lokal gespeicherten Daten einsehen und löschen.
+        </p>
+
+        <h2>6. Deine Rechte</h2>
+        <p>
+          Du hast das Recht auf:
+        </p>
+        <ul>
+          <li>Auskunft über gespeicherte Daten</li>
+          <li>Löschung deiner Daten (über den Elternbereich oder Browser-Einstellungen)</li>
+          <li>Widerspruch gegen die Datenverarbeitung</li>
+          <li>Beschwerde bei einer Aufsichtsbehörde</li>
+        </ul>
+
+        <h2>7. Änderungen</h2>
+        <p>
+          Wir behalten uns vor, diese Datenschutzerklärung anzupassen, um sie aktuellen rechtlichen Anforderungen anzugleichen oder Änderungen unserer Leistungen umzusetzen.
+        </p>
+
+        <p style="margin-top: var(--s-4); font-size: var(--text-sm);">
+          <em>Stand: Dezember 2025</em>
+        </p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
